@@ -41,7 +41,7 @@ https www.example.com 443 /catalog/
 
 ### 2.設定ファイルの編集
 ユーザが変更する可能性のあるパラメータは設定ファイル「`config.ini`」に定義されている。  
-[設定ファイルの詳細]()を参照の上、適宜変更すること。  
+`config.ini`の各項目の説明は[Configure](https://github.com/gyoisamurai/GyoiThon/wiki/Configure)を参照のこと。  
 
 ## GyoiThonの実行
 ### 1.デフォルトモードで実行
