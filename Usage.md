@@ -15,6 +15,7 @@ options:
     -l   Optional : Analyze log based HTTP response for identify product/version.
     -h --help     Show this help message and exit.
 ```
+※GyoiThonのインストール手順は[こちら](https://github.com/gyoisamurai/GyoiThon/wiki/Installation)をご参照ください。  
 
 ## 事前準備
 ### 1.ターゲットファイルの編集
