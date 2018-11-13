@@ -1,5 +1,5 @@
-## Usage
-GyoiThonはオプション未指定のデフォルトモードの他、オプションを付けることで様々な調査を行うことが可能である。  
+# Usage
+GyoiThonはオプション未指定のデフォルトモードの他、[様々なオプションを組み合わせ](https://github.com/gyoisamurai/GyoiThon/wiki/Usage#Complex_mode)て調査することも可能である。  
 
 ```
 usage:
@@ -16,8 +16,8 @@ options:
     -h --help     Show this help message and exit.
 ```
 
-### 事前準備
-#### 1.ターゲットファイルの編集
+## 事前準備
+### 1.ターゲットファイルの編集
 調査対象サーバに関する情報を`host.txt`に記載する。  
 サーバ情報の記載形式は「`Protocol_FQDN(or IP address)_Port number_Root Path`」。  
 ※「`_`」は半角スペース。  
@@ -38,25 +38,24 @@ https www.example.com 443 /catalog/
 |:-----|
 | `Root Path`の最初と最後には「`/`」を入れること。 |
 
-#### 2.設定ファイルの編集
+### 2.設定ファイルの編集
 ユーザが変更する可能性のあるパラメータは設定ファイル「`config.ini`」に定義されている。  
 [設定ファイルの詳細]()を参照の上、適宜変更すること。  
 
-### GyoiThonの実行
-#### 1.デフォルトモードで実行
+## GyoiThonの実行
+### 1.デフォルトモードで実行
 ```
 root@kali:~/GyoiThon# python3 gyoithon.py
 ```
 
 デフォルトモードでは、以下に示す必要最低限の情報収集を行う。  
 
- 1. 脆弱性情報の更新（脆弱性データベースはNVDを利用）
- 2. Web CrawlingによるHTTPレスポンスの収集
- 3. シグネチャを用いた製品/バージョンの調査
- 4. 特定した製品/バージョンの脆弱性調査
- 5. 不要なコメントの調査
- 6. 不要なデバッグメッセージの調査
- 7. ログインページ有無の調査
+ 1. Web CrawlingによるHTTPレスポンスの収集
+ 2. シグネチャを用いた製品/バージョンの調査
+ 3. 特定した製品/バージョンの脆弱性調査（NVDを利用）
+ 4. 不要なコメントの調査
+ 5. 不要なデバッグメッセージの調査
+ 6. ログインページ有無の調査
 
 なお、Web CrawlingにはPythonのライブラリ「`Scrapy`」を利用している。  
 `config.ini`の下記パラメータを変更することで、Scrapyの動作設定を変更することが可能である。  
@@ -66,7 +65,7 @@ root@kali:~/GyoiThon# python3 gyoithon.py
 |Spider|depth_limit|Crawlingで探索する最大階層。デフォルトは「2階層」。|
 ||delay_time|Crawlingの時間間隔。デフォルトは「3秒」。|
 
-#### 2.クラウドサービス調査モードで実行
+### 2.クラウドサービス調査モードで実行
 ```
 root@kali:~/GyoiThon# python3 gyoithon.py -s
 ```
@@ -81,14 +80,14 @@ root@kali:~/GyoiThon# python3 gyoithon.py -s
 本パラメータは、AzureサービスのIPアドレス範囲を定義したXMLが置かれたURLとなる。  
 本URLは数日に1回の頻度で変更されるため、GyoiThonを実行する前に[Microsoft Azure Datacenter IP Ranges](https://www.microsoft.com/en-us/download/confirmation.aspx?id=41653)のリンク「click here to download manually」のURLを取得し、本パラメータに設定する。  
 
-#### 3.機械学習モードで起動
+### 3.機械学習モードで実行
 ```
 root@kali:~/GyoiThon# python3 gyoithon.py -m
 ```
 
 「`-m`」オプションを付けた場合、デフォルトモードの調査に加え、機械学習（Naive Bayes）を用いた製品/バージョンの調査を行う。  
 
-#### 4.Google Hackingモードで起動
+### 4.Google Hackingモードで起動
 ```
 root@kali:~/GyoiThon# python3 gyoithon.py -g
 ```
@@ -105,7 +104,7 @@ root@kali:~/GyoiThon# python3 gyoithon.py -g
 |:-----|
 | Google Custom Search APIは1日100クエリまでは無料で利用可能である。しかし、それ以上のクエリを発行する場合は課金が必要となる。 |
 
-#### 5.デフォルトコンテンツ探索モードで起動
+### 5.デフォルトコンテンツ探索モードで実行
 ```
 root@kali:~/GyoiThon# python3 gyoithon.py -e
 ```
@@ -121,7 +120,7 @@ root@kali:~/GyoiThon# python3 gyoithon.py -e
 |:-----|
 | 本モードは数百ものアクセスを伴うため、Webサーバ側に負荷が掛かる可能性がある。また、アクセスログに大量の404エラーログが記録されることで、監視によるアラートが上がる可能性がある。よって、**必ず事前に監視やサーバ管理者等の関係者に周知し、自身の管理下にあるサーバに対して実行すること**。 |
 
-#### 5.Censys連携モードで起動
+### 6.Censys連携モードで実行
 ```
 root@kali:~/GyoiThon# python3 gyoithon.py -c
 ```
@@ -138,7 +137,7 @@ Censysの[マイページ](https://censys.io/login)からAPIキーとSecretキ�
 |:-----|
 | 2018年11月13日時点では、空きポート番号とサーバ証明書情報をコンソールに表示するのみに留まっている。今後、更なる情報を収集できるように拡張予定である。 |
 
-#### 6.Metasploit連携モードで起動
+### 7.Metasploit連携モードで実行
 ```
 root@kali:~/GyoiThon# python3 gyoithon.py -p
 ```
@@ -160,12 +159,12 @@ root@kali:~/GyoiThon# python3 gyoithon.py -p
 |:-----|
 | 本モードはMetasploitに備わっているExploitモジュールを実行するため、Webサーバ側の稼働に影響を与える可能性が高い。また、Exploitモジュールは実際の攻撃に近い動作をするため、監視によるアラートが上がる可能性がある。よって、**必ず事前に監視やサーバ管理者等の関係者に周知し、自身の管理下にあるサーバに対して実行すること**。 |
 
-#### 7.蓄積ログ分析モードで起動
+### 8.蓄積ログ分析モードで実行
 ```
 root@kali:~/GyoiThon# python3 gyoithon.py -l "Full path of stored logs"
 ```
 
-「`-l`」オプションを付けた場合、事前に取得/蓄積されたHTTPレスポンスログを基に各種調査を行う。  
+「`-l`」オプションを付けた場合、（Web Crawlingは行わずに）事前に取得/蓄積されたHTTPレスポンスログに対して各種調査を行う。  
 
 本モードは、ScrapyでWeb CrawlingができないWebアプリケーションを想定している。  
 （Local Proxyを用いて手動でログを収集する等の）他手段で収集したHTTPレスポンスログを使用することで、デフォルトモードのWeb Crawlingと同じ調査が可能となる。  
@@ -174,7 +173,28 @@ root@kali:~/GyoiThon# python3 gyoithon.py -l "Full path of stored logs"
 |:-----|
 | ログファイルの拡張子は「`.log`」とすること。 |
 
-### レポートの確認
+### <a name="Complex_mode">9.複数のモードを組み合わせて実行</a>
+#### 「クラウドサービス調査モード」と「機械学習モード」の組み合わせ
+```
+root@kali:~/GyoiThon# python3 gyoithon.py -s -m
+```
+
+#### 「クラウドサービス調査モード」と「Google Hackingモード」の組み合わせ
+```
+root@kali:~/GyoiThon# python3 gyoithon.py -s -g
+```
+
+#### 「クラウドサービス調査モード」と「機械学習モード」と「Google Hackingモード」の組み合わせ
+```
+root@kali:~/GyoiThon# python3 gyoithon.py -s -m -g
+```
+
+#### 全オプションを付与
+```
+root@kali:~/GyoiThon# python3 gyoithon.py -s -m -g -e -c -p -l "Full path of stored logs"
+```
+
+## レポートの確認
 GyoiThonの実行が完了すると、下記のPathに調査対象サーバ毎のレポートが生成される。  
 
 ```
