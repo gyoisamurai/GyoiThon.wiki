@@ -71,15 +71,13 @@ root@kali:~/GyoiThon# python3 gyoithon.py
 root@kali:~/GyoiThon# python3 gyoithon.py -s
 ```
 
-「`-s`」オプションを付けた場合、デフォルトモードの調査に加え、クラウドサービス利用有無の調査を行う。  
-なお、下記パラメータは実行前に必ず変更する必要がある。  
+「`-s`」オプションを付けた場合、デフォルトモードの調査に加え、クラウドサービス利用有無の調査を行う。なお、`config.ini`の下記パラメータは実行前に必ず変更する必要がある。  
 
 |カテゴリ|項目|解説|
 |:----|:----|:----|
 |CloudChecker|azure_ip_range|Azure Datacenter IP Rangesの取得先URL。|
 
-本パラメータは、AzureサービスのIPアドレス範囲を定義したXMLが置かれたURLとなる。  
-本URLは数日に1回の頻度で変更されるため、GyoiThonを実行する前に[Microsoft Azure Datacenter IP Ranges](https://www.microsoft.com/en-us/download/confirmation.aspx?id=41653)のリンク「click here to download manually」のURLを取得し、本パラメータに設定する。  
+本パラメータは、AzureサービスのIPアドレス範囲を定義したXMLが置かれたURLとなる。本URLは数日に1回の頻度で変更されるため、GyoiThonを実行する前に[Microsoft Azure Datacenter IP Ranges](https://www.microsoft.com/en-us/download/confirmation.aspx?id=41653)のリンク「click here to download manually」のURLを取得し、本パラメータに設定する。  
 
 ### 3.機械学習モードで実行
 ```
@@ -93,8 +91,7 @@ root@kali:~/GyoiThon# python3 gyoithon.py -m
 root@kali:~/GyoiThon# python3 gyoithon.py -g
 ```
 
-「`-g`」オプションを付けた場合、デフォルトモードの調査に加え、Google Custom Search APIを用いた製品/バージョンの調査を行う。  
-[Google API key](https://console.cloud.google.com/apis/dashboard)と[Search Engine ID](https://support.google.com/customsearch/answer/2649143?hl=ja)を取得の上、設定ファイルの下記パラメータに設定する必要がある。  
+「`-g`」オプションを付けた場合、デフォルトモードの調査に加え、Google Custom Search APIを用いた製品/バージョンの調査を行う。[Google API key](https://console.cloud.google.com/apis/dashboard)と[Search Engine ID](https://support.google.com/customsearch/answer/2649143?hl=ja)を取得の上、`config.ini`の下記パラメータに設定する必要がある。  
 
 |カテゴリ|項目|解説|
 |:----|:----|:----|
@@ -110,8 +107,7 @@ root@kali:~/GyoiThon# python3 gyoithon.py -g
 root@kali:~/GyoiThon# python3 gyoithon.py -e
 ```
 
-「`-e`」オプションを付けた場合、デフォルトモードの調査に加え、CMSやWebサーバといった製品固有のデフォルトコンテンツ探索を行う。  
-なお、設定ファイルの下記パラメータを変更することで、コンテンツ探索の時間間隔を変更することが可能である。    
+「`-e`」オプションを付けた場合、デフォルトモードの調査に加え、CMSやWebサーバといった製品固有のデフォルトコンテンツ探索を行う。なお、`config.ini`の下記パラメータを変更することで、コンテンツ探索の時間間隔を変更することが可能である。    
 
 |カテゴリ|項目|解説|
 |:----|:----|:----|
@@ -126,8 +122,7 @@ root@kali:~/GyoiThon# python3 gyoithon.py -e
 root@kali:~/GyoiThon# python3 gyoithon.py -c
 ```
 
-「`-c`」オプションを付けた場合、デフォルトモードの調査に加え、[Censys](https://censys.io/)を利用した空きポート番号やサーバ証明書の調査を行う。  
-Censysの[マイページ](https://censys.io/login)からAPIキーとSecretキーを取得の上、設定ファイルの下記パラメータに設定する必要がある。  
+「`-c`」オプションを付けた場合、デフォルトモードの調査に加え、[Censys](https://censys.io/)を利用した空きポート番号やサーバ証明書の調査を行う。Censysの[マイページ](https://censys.io/login)からAPIキーとSecretキーを取得の上、`config.ini`の下記パラメータに設定する必要がある。  
 
 |カテゴリ|項目|解説|
 |:----|:----|:----|
@@ -145,7 +140,7 @@ root@kali:~/GyoiThon# python3 gyoithon.py -p
 
 「`-p`」オプションを付けた場合、デフォルトモードの調査に加え、Penetration test frameworkの[Metasploit](https://www.metasploit.com/)を利用し、サーバへの侵入に繋がる脆弱性の有無を調査を行う。  
 
-事前にMetasploitのRPCサーバを起動した上で、設定ファイルの下記パラメータを設定する必要がある。  
+事前にMetasploitのRPCサーバを起動した上で、`config.ini`の下記パラメータを設定する必要がある。  
 
 |カテゴリ|項目|解説|
 |:----|:----|:----|
