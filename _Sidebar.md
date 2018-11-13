@@ -9,7 +9,10 @@
 # Presentation
 * [JANOG41](https://www.janog.gr.jp/meeting/janog41/program/sp5sts)
 * [Black Hat ASIA 2018 Arsenal](https://www.blackhat.com/asia-18/arsenal/schedule/index.html#gyoithon-9651)
+  * [handout](https://github.com/gyoisamurai/GyoiThon/blob/master/handout/BHA2018_handout.pdf)
 * [DEFCON26 DemoLabs](https://www.defcon.org/html/defcon-26/dc-26-demolabs.html#GyoiThon)
+  * [slide](https://github.com/gyoisamurai/GyoiThon/blob/master/handout/DEFCON26_slide.pdf)
+  * [handout](https://github.com/gyoisamurai/GyoiThon/blob/master/handout/BHUSA2018_handout.pdf)
 * [AV TOKYO 2018 HIVE](http://ja.avtokyo.org/avtokyo2018/event)
 
 # Change log
