@@ -1,5 +1,5 @@
 # Usage
-GyoiThonはオプション未指定のデフォルトモードの他、[様々なオプションを組み合わせ](https://github.com/gyoisamurai/GyoiThon/wiki/Usage#Complex_mode)て調査することも可能である。  
+GyoiThonはオプション未指定の[デフォルトモード](https://github.com/gyoisamurai/GyoiThon/wiki/Usage#default_mode)の他、[オプションを組み合わせる](https://github.com/gyoisamurai/GyoiThon/wiki/Usage#Complex_mode)ことで、調査対象サーバの様々な情報を取得することが可能である。  
 
 ```
 usage:
@@ -15,7 +15,7 @@ options:
     -l   Optional : Analyze log based HTTP response for identify product/version.
     -h --help     Show this help message and exit.
 ```
-※GyoiThonのインストール手順は[こちら](https://github.com/gyoisamurai/GyoiThon/wiki/Installation)をご参照ください。  
+※GyoiThonのインストール手順は[Installation](https://github.com/gyoisamurai/GyoiThon/wiki/Installation)を参照のこと。  
 
 ## 事前準備
 ### 1.ターゲットファイルの編集
@@ -27,7 +27,7 @@ options:
 https gyoithon.example.com 443 /
 ```
 
-調査対象サーバが複数存在する場合は、以下のように纏めて記載することで、1実行で全サーバの調査を行うことが可能である。  
+`host.txt`を以下のように記載することで、1回の実行で複数サーバの調査を行うことも可能である。  
 
 ```
 https gyoithon.example.com 443 /
@@ -44,7 +44,7 @@ https www.example.com 443 /catalog/
 `config.ini`の各項目の説明は[Configure](https://github.com/gyoisamurai/GyoiThon/wiki/Configure)を参照のこと。  
 
 ## GyoiThonの実行
-### 1.デフォルトモードで実行
+### <a name="default_mode">1.デフォルトモードで実行</a>
 ```
 root@kali:~/GyoiThon# python3 gyoithon.py
 ```
