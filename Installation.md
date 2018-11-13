@@ -2,27 +2,24 @@
 ### 実行環境の整備
 Python3の実行環境がインストールされている事を前提にする。  
 
-#### Step.0 git clone GyoiThon's repository.
-GyoiThonリポジトリの取得。  
-
+#### 1. GyoiThonのGitHubリポジトリの取得
 ```
 root@kali:~# git clone https://github.com/gyoisamurai/GyoiThon.git
 ```
 
-#### Step.1 Get python3-pip
-Python3のpipパッケージの取得。  
-
+#### 2. Python3のパッケージ管理ライブラリ「`pip3`」の取得
 ```
 root@kali:~# apt-get install python3-pip
 ```
 
-#### Step.2 install required packages.
-GyoiThonの動作に必要となるPython標準外パッケージのインストール。  
+必要に応じて`apt-get update`を実行すること。  
 
+#### 3. Python3標準外パッケージのインストール
 ```
 root@kali:~# cd GyoiThon
 root@kali:~/GyoiThon# pip3 install -r requirements.txt
 ```
 
 ### 設定ファイルの編集
-[Usage](https://github.com/gyoisamurai/GyoiThon/wiki/Usage)を参照のこと。  
+GyoiThonの動作モードに応じて設定ファイルを編集する。  
+詳細は[Usage](https://github.com/gyoisamurai/GyoiThon/wiki/Usage)を参照のこと。  
