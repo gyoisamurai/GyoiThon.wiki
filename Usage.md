@@ -138,7 +138,7 @@ root@kali:~/GyoiThon# python3 gyoithon.py -c
 root@kali:~/GyoiThon# python3 gyoithon.py -p
 ```
 
-「`-p`」オプションを付けた場合、デフォルトモードの調査に加え、Penetration test frameworkの[Metasploit](https://www.metasploit.com/)を利用し、サーバへの侵入に繋がる脆弱性の有無を調査を行う。  
+「`-p`」オプションを付けた場合、デフォルトモードの調査に加え、Penetration test frameworkの[Metasploit](https://www.metasploit.com/)を利用し、サーバへの侵入に繋がる脆弱性の有無を調査する。  
 
 事前にMetasploitのRPCサーバを起動した上で、`config.ini`の下記パラメータを設定する必要がある。  
 
@@ -217,7 +217,7 @@ gyoithon_report_192.168.220.129_WackoPicko.csv
 |prod_version|製品のバージョン|`2.2.14`|
 |prod_trigger|製品特定時のトリガ（証跡）|`Apache/2.2.14`|
 |prod_type|製品カテゴリ（Web or CMS or Framework etc..）|`Web`|
-|prod_vuln|該当するCVE番号（CVSSスコアの高い順に3個）|`CVE-2017-3167, CVE-2017-3169, CVE-2017-7668`|
+|prod_vuln|該当するCVE番号（CVSSスコアの降順に列挙）|`CVE-2017-3167, CVE-2017-3169, CVE-2017-7668` ...|
 |origin_login|Webアプリ独自のログイン画面有無（機械学習による推定とURL文字列判定の2パターン）|`Log : 37.5 %\nUrl : 100.0 %`|
 |origin_login_trigger|ログイン画面判定時のトリガ（証跡）|`Log : name",<input type="password"\nUrl : login`|
 |wrong_comment|特定した不要なコメント|`パスワードは「password1234」です。`|
