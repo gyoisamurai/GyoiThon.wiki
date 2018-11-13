@@ -1,14 +1,16 @@
 # Overview
-* [Home](https://github.com/13o-bbr-bbq/machine_learning_security/wiki)  
-* [Demonstration](https://github.com/13o-bbr-bbq/machine_learning_security/wiki/Demo)  
+* [Home](https://github.com/gyoisamurai/GyoiThon/wiki)  
+* [Demonstration](https://github.com/gyoisamurai/GyoiThon/wiki/Demo)  
 
 # Getting Started
-* [Installation](https://github.com/13o-bbr-bbq/machine_learning_security/wiki/Installation)  
-* [Usage](https://github.com/13o-bbr-bbq/machine_learning_security/wiki/Usage)  
+* [Installation](https://github.com/gyoisamurai/GyoiThon/wiki/Installation)  
+* [Usage](https://github.com/gyoisamurai/GyoiThon/wiki/Usage)  
 
 # Presentation
-* [Black Hat USA 2018 Arsenal](https://github.com/13o-bbr-bbq/machine_learning_security/blob/master/DeepExploit/doc/BHUSA2018Arsenal_20180802.pdf)
-* [DEF CON 26! AI Village Exhibit](https://github.com/13o-bbr-bbq/machine_learning_security/blob/master/DeepExploit/doc/DEFCON_AIVillage_20180802.pdf)
+* [JANOG41](https://www.janog.gr.jp/meeting/janog41/program/sp5sts)
+* [Black Hat ASIA 2018 Arsenal](https://www.blackhat.com/asia-18/arsenal/schedule/index.html#gyoithon-9651)
+* [DEFCON26 DemoLabs](https://www.defcon.org/html/defcon-26/dc-26-demolabs.html#GyoiThon)
+* [AV TOKYO 2018 HIVE](http://ja.avtokyo.org/avtokyo2018/event)
 
 # Change log
-* [Change log](https://github.com/13o-bbr-bbq/machine_learning_security/wiki/Changelog)
+* [Change log](https://github.com/gyoisamurai/GyoiThon/wiki/Changelog)
