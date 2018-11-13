@@ -157,3 +157,39 @@ root@kali:~/GyoiThon# python3 gyoithon.py -l "Full path of stored logs"
 ```
 
 （Webアプリケーションの特性上）ScrapyでHTTPレスポンスログが収集できない場合、他の手段で収集したHTTPレスポンスログを使用することを想定したモード。  
+
+### レポートの確認
+GyoiThonを実行すると、以下のPathに対象毎のレポートが生成される。  
+
+```
+root@kali:~/GyoiThon/report# ls
+gyoithon_report_192.168.220.129_1082018338.csv
+gyoithon_report_192.168.220.129_bodgeit.csv
+gyoithon_report_192.168.220.129_cyclone.csv
+gyoithon_report_192.168.220.129_vicnum.csv
+gyoithon_report_192.168.220.129_WackoPicko.csv
+```
+レポート名の形式は「`gyoithon_report_`（固定）+ `FQDN(or IP address)` + `Root Path`」となる。  
+また、レポートの各カラムは以下となる。  
+
+|カラム|解説|記載例|
+|:----|:----|:----|
+|fqdn|対象サーバのFQDN|`www.gyoithon.example.com`|
+|ip_addr|対象サーバのIPアドレス|`192.168.220.129`|
+|port|対象サーバのポート番号|80|
+|cloud_type|利用しているクラウドサービス（Azure or AWS or GCP）|`AWS`|
+|method|GyoiThonの調査手法名|`Crawling`|
+|url|アクセスしたURL|`http://192.168.220.129:80/WackoPicko/admin/index.php?page=login`|
+|vendor_name|特定した製品のベンダー名|`apache`|
+|prod_name|製品名|`http_server`|
+|prod_version|製品のバージョン|`2.2.14`|
+|prod_trigger|製品特定時のトリガ（証跡）|`Apache/2.2.14`|
+|prod_type|製品カテゴリ（Web or CMS or Framework etc..）|`Web`|
+|prod_vuln|該当するCVE番号（CVSSスコアの高い順に3個）|`CVE-2017-3167, CVE-2017-3169, CVE-2017-7668`|
+|origin_login|Webアプリ独自のログイン画面有無（機械学習による推定とURL文字列判定の2パターン）|`Log : 37.5 %\nUrl : 100.0 %`|
+|origin_login_trigger|ログイン画面判定時のトリガ（証跡）|`Log : name",<input type="password"\nUrl : login`|
+|wrong_comment|特定した不要なコメント|`パスワードは「password1234」です。`|
+|error_msg|特定した不要なメッセージ|`Error`|
+|server_header|HTTPレスポンスのServerヘッダ値|`Server: Apache/2.2.14 (Ubuntu) mod_mono/2.4.3 PHP/5.3.2`|
+|log|生ログのPath|`/usr/home/~snip~/http_192.168.220.129_80_20181112170525765.log`|
+|date|調査日時|`2018/11/12  17:05:25`|
