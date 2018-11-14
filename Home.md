@@ -161,3 +161,34 @@ Report's style is html.
 
  * sample
  [![gyoithon_report](./img/gyoi_report.png)](https://github.com/gyoisamurai/GyoiThon/blob/master/classifier4gyoithon/report/gyoithon_report.html)
+
+## Operation check environment
+ * Kali Linux 2018.2 (for Metasploit)
+   * Memory: 8.0GB
+   * Metasploit Framework 4.16.48-dev
+ * ubuntu 16.04 LTS (Host OS)
+   * CPU: Intel(R) Core(TM) i5-5200U 2.20GHz
+   * Memory: 8.0GB
+   * Python 3.6.1（Anaconda3）
+   * docopt==0.6.2
+   * jinja2==2.10
+   * msgpack-python==0.4.8
+   * pandas==0.23.4
+   * urllib3==1.23
+   * Scrapy==1.5.1
+
+## ライセンス
+[Apache License 2.0](https://github.com/gyoisamurai/GyoiThon/blob/master/LICENSE)
+
+## SNS
+ * [Gyoi Slack](https://gyoithon.slack.com)
+
+## 連絡先
+ gyoiler3@gmail.com  
+
+ * [Masafumi Masuya](https://www.blackhat.com/asia-18/arsenal/schedule/presenters.html#masafumi-masuya-36855)  
+ [https://twitter.com/gyoizamurai](https://twitter.com/gyoizamurai)
+ * [Toshitsugu Yoneyama](https://www.blackhat.com/asia-18/arsenal/schedule/presenters.html#toshitsugu-yoneyama-36864)  
+ [https://twitter.com/yoneyoneyo](https://twitter.com/yoneyoneyo)
+ * [Isao Takaesu](https://www.blackhat.com/asia-18/arsenal/schedule/presenters.html#isao-takaesu-33544)  
+ [https://twitter.com/bbr_bbq](https://twitter.com/bbr_bbq)
