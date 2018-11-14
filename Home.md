@@ -2,13 +2,13 @@
 
 ![gyoithon's logo](https://github.com/gyoisamurai/GyoiThon/raw/master/img/gyoi_logo.png)  
 
-# **GyoiThon (ギョイソン)**   
-**Next generation penetration test tool**
+# **GyoiThon (ギョイソン)**  
+**Next generation penetration test tool**  
 
 ## 概要
 GyoiThonはWebサーバのIntelligence Gatheringに特化したツールである。  
 
-GyoiThonは機械学習やGoogle Custom Search/Censys連携、デフォルトコンテンツ探索等を駆使し、Webサーバに関する情報をリモート/ブラックボックスアクセスで収集することが可能である。主な特徴は以下のとおり。  
+GyoiThonは**リモート**から対象のWebサーバにアクセスし、サーバ上で稼働している**製品（CMS, Webサーバソフトウエア, Framework, Language等）を特定**する。そして、製品に関連するCVE番号を列挙する。また、**Metasploit連携で特定した製品に関するExploitを実行**することも可能である。これらの行為を**全自動で実行**する。GyoiThonの主な特徴は以下のとおり。  
 
  * リモートアクセス/全自動  
    GyoiThonは**リモートアクセスのみ**で対象Webサーバの情報を**全自動**で収集可能である。  
@@ -17,11 +17,13 @@ GyoiThonは機械学習やGoogle Custom Search/Censys連携、デフォルトコ
    GyoiThonは**正常アクセスの範囲内**で情報を収集可能である。  
    よって、対象サーバに対する影響を最小限に抑える事ができる。  
    ※一部のオプション（Metasploit連携, コンテンツ探索等）は対象サーバに影響を与えるため注意が必要。  
- * 強力な情報収集エンジン  
+ * 様々な情報を収集  
    GyoiThonには、個性豊かな情報収集エンジンが備わっている。  
    例えば、Web Crawler, Google Custom Search API, Censys, デフォルトコンテンツ探索, クラウドサービス調査等である。  
-   また、収集した情報を**シグネチャと機械学習で分析**することで、Webサーバで稼働している製品/バージョン/関連するCVE番号や、不要なコメント/デバッグメッセージ, ログイン画面の有無等を高速に特定することができる。  
- * 
+   収集した情報を**シグネチャと機械学習で分析**することで、Webサーバで稼働している**製品/バージョン/CVE番号**, **不要なコメント/デバッグメッセージ**, **ログイン画面の有無**, **利用しているクラウドサービス**等を高速に調査することが可能である。  
+ * リアルな脆弱性の調査  
+   GyoiThonはMetasploitと連携することで、特定した製品に対するExploitを実行することが可能である。  
+   これにより、CVE番号の列挙だけではなく、**実際に対象Webサーバが脆弱性の影響を受けるか否か**を調査することができる。  
 
 ![overview](https://github.com/gyoisamurai/GyoiThon/raw/master/img/overview.png)  
 
