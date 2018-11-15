@@ -32,7 +32,7 @@ GyoiThon is a **growing penetration test tool using Machine Learning**.
  GyoiThon **identifies the software installed on web server** (OS, Middleware, Framework, CMS, etc...) based on the learning data. After that, it **executes valid exploits** for the identified software using Metasploit. Finally, it **generates reports** of scan results. GyoiThon executes the above processing **automatically**. 
 
  * Processing steps  
- ![Processing flow](./img/processing_flow.png)
+ ![Processing flow](https://github.com/gyoisamurai/GyoiThon/raw/master/img/processing_flow.png)
 
  GyoiThon executes the above "Step1" - "Step4" fully automatically.  
  **User's only operation is to input the top URL** of the target web server in GyoiThon.
@@ -160,7 +160,7 @@ GyoiThon generates a report that summarizes vulnerabilities.
 Report's style is html.  
 
  * sample
- [![gyoithon_report](./img/gyoi_report.png)](https://github.com/gyoisamurai/GyoiThon/blob/master/classifier4gyoithon/report/gyoithon_report.html)
+ [![gyoithon_report](https://github.com/gyoisamurai/GyoiThon/raw/master/img/gyoi_report.png)](https://github.com/gyoisamurai/GyoiThon/blob/master/classifier4gyoithon/report/gyoithon_report.html)
 
 ## Operation check environment
  * Kali Linux 2018.2 (for Metasploit)
