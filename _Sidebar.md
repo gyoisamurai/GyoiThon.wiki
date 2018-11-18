@@ -6,6 +6,7 @@
 * [Installation](https://github.com/gyoisamurai/GyoiThon/wiki/Installation)  
 * [Usage](https://github.com/gyoisamurai/GyoiThon/wiki/Usage)  
 * [Configure](https://github.com/gyoisamurai/GyoiThon/wiki/Configure)
+* [How to](https://github.com/gyoisamurai/GyoiThon/wiki/Howto)
 
 # Presentation
 * [JANOG41](https://www.janog.gr.jp/meeting/janog41/program/sp5sts)
