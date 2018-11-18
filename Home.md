@@ -41,6 +41,10 @@ GyoiThonは**リモート**から対象のWebサーバにアクセスし、サ�
 
 ![overview](https://github.com/gyoisamurai/GyoiThon/raw/master/img/overview.png)  
 
+| Note |
+|:-----|
+| ご興味を持った方は、**あなたの管理下にあるサーバ**に対し、**あなた自身の責任の下**でお使いください。 |
+
 ## 動作確認環境
  * Kali Linux 2018.2
    * CPU: Intel(R) Core(TM) i5-5200U 2.20GHz
