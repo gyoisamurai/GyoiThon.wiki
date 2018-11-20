@@ -63,8 +63,12 @@ root@kali:~/GyoiThon# python3 gyoithon.py
 
 |カテゴリ|項目|解説|
 |:----|:----|:----|
-|Spider|depth_limit|Crawlingで探索する最大階層。デフォルトは「2階層」。|
-||delay_time|Crawlingの時間間隔。デフォルトは「3秒」。|
+|Spider|depth_limit|Crawlingで探索する最大階層。デフォルトは`2`階層。|
+||delay_time|Crawlingの時間間隔。デフォルトは`3`秒。|
+||time_out|Spiderのタイムアウト時間。デフォルトは`600`秒。|
+||item_count|最大URL抽出数。デフォルトは`300`個。 |
+||page_count|1ページあたりの最大URL抽出数。デフォルトは`0`（制限なし）。 |
+||error_count|最大許容エラー数。デフォルトは`0`個（制限なし）。 |
 
 ### 2.クラウドサービス調査モードで実行
 ```
