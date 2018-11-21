@@ -12,6 +12,8 @@
 * 2018年08月12日:[DEFCON26 DemoLabs](https://www.defcon.org/html/defcon-26/dc-26-demolabs.html#GyoiThon)
   * [slide](https://github.com/gyoisamurai/GyoiThon/blob/master/handout/DEFCON26_slide.pdf)
   * [handout](https://github.com/gyoisamurai/GyoiThon/blob/master/handout/BHUSA2018_handout.pdf)
+* 2018年10月24日:[OWS in CSS2018](https://www.iwsec.org/ows/2018/)
+  * [slide](https://www.slideshare.net/babaroa/oss-120683489)
 * 2018年11月03日:[AV TOKYO 2018 HIVE](http://ja.avtokyo.org/avtokyo2018/event)
 
 ## ドキュメント
