@@ -86,6 +86,10 @@
 ||output_filename|Crawlingログのファイル名。変更不要。|_crawl_result.json|
 ||depth_limit|Crawlingの最大階層。**適宜変更**。|2|
 ||delay_time|Crawlingの実行間隔。単位は秒。**適宜変更**。|3.0|
+||time_out|Spiderのタイムアウト時間。単位は秒。**適宜変更**。|600|
+||item_count|最大URL抽出数。**適宜変更**。|300|
+||page_count|1ページあたりの最大URL抽出数。**適宜変更**。|0|
+||error_count|最大許容エラー数。**適宜変更**。|0|
 |Exploit||||
 ||server_host|RPCサーバに割り当てたIPアドレス。**適宜変更**。|192.168.220.150|
 ||server_port|RPCサーバに割り当てたポート番号。**適宜変更**。|55553|
