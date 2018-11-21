@@ -77,12 +77,11 @@
 |Report||||
 ||report_path|レポートの出力Path。変更不要。|report|
 ||report_name|レポートのファイル名。変更不要。|gyoithon_report_*.csv|
-||report_name_exploit|Exploitレポートのファイル名。変更不要。|gyoithon_report.html|
-||report_temp|Exploit結果の一次保管ファイル名。変更不要。|report_temp.csv|
+||report_name_exploit|Exploitレポートのファイル名。変更不要。|gyoithon_exploit_report_*.html|
+||report_temp|Exploit結果の一次保管ファイル名。変更不要。|gyoithon_exploit_temp_*.csv|
 ||template|Exploitレポートのテンプレート。変更不要。|report_template.html|
 ||header|Exploitレポートのカラム名。変更不要。|fqdn@ip_addr@port@cloud_type@method@url@vendor_name@prod_name@prod_version@prod_trigger@prod_type@prod_vuln@origin_login@origin_login_trigger@wrong_comment@error_msg@server_header@log@date|
 |Spider||||
-||output_base_path|Crawlingログの保管Path。変更不要。|crawl_result|
 ||output_filename|Crawlingログのファイル名。変更不要。|_crawl_result.json|
 ||depth_limit|Crawlingの最大階層。**適宜変更**。|2|
 ||delay_time|Crawlingの実行間隔。単位は秒。**適宜変更**。|3.0|
