@@ -215,10 +215,10 @@ heartcore@heartcore@*@(<meta name=["']author["'] content=["']{2}).*
 Format: field1@field2
 ```
 
-|Type|Field#|Description|Example|
+|Type|Field#|Description|
 |:---|:---|:---|:---|
-|必須|1|画面種別|`Login`|
-|必須|2|正規表現で記述した製品の特徴量|`.*(<input.*type=[\"']text[\"'].*name=[\"']user|uid|username|user_name|name[\"']).*>`|
+|必須|1|画面種別|
+|必須|2|正規表現で記述した製品の特徴量|
 
 * Example  
 ```
