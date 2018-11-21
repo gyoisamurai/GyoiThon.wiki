@@ -155,10 +155,10 @@ Format: field1
 Format: field1@field2
 ```
 
-|Type|Field#|Description|Example|
-|:---|:---|:---|:---|
-|必須|1|画面種別|`Login`|
-|必須|2|画面種別を特定する正規表現|`.*(login|log_in|logon|log_on|signin|sign_in).*`|
+|Type|Field#|Description|
+|:---|:---|:---|
+|必須|1|画面種別|
+|必須|2|画面種別を特定する正規表現|
 
 * Example  
 ```
