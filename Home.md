@@ -19,6 +19,10 @@
 * [Usage](https://github.com/gyoisamurai/GyoiThon/wiki/Usage/)
 * [Demonstration](https://www.youtube.com/watch?v=cFgyBJuYQQ4)
 
+## Slack
+ * [https://gyoithon.slack.com](https://gyoithon.slack.com)  
+ [GyoiThon Slackへの参加!!](https://docs.google.com/forms/d/e/1FAIpQLSeuT-HNF-geek1IM3qBWViTVJbLUr3GZR2Hzuow30734X70gw/viewform)  
+
 ## 概要
 GyoiThonはWebサーバのIntelligence Gatheringに特化したツールである。  
 
@@ -66,9 +70,6 @@ GyoiThonは**リモート**から対象のWebサーバにアクセスし、サ�
 
 ## ライセンス
 [Apache License 2.0](https://github.com/gyoisamurai/GyoiThon/blob/master/LICENSE)
-
-## SNS
- * [Gyoi Slack](https://gyoithon.slack.com)
 
 ## 連絡先
  gyoiler3@gmail.com  
