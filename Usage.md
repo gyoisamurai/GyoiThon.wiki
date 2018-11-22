@@ -199,20 +199,26 @@ GyoiThonの実行が完了すると、下記のPathに調査対象サーバ毎�
 
 ```
 root@kali:~/GyoiThon/report# ls
-gyoithon_report_192.168.220.129_1082018338.csv
-gyoithon_report_192.168.220.129_bodgeit.csv
-gyoithon_report_192.168.220.129_cyclone.csv
-gyoithon_report_192.168.220.129_vicnum.csv
-gyoithon_report_192.168.220.129_WackoPicko.csv
+gyoithon_report_192.168.220.129_80_1082018338.csv
+gyoithon_report_192.168.220.129_80_bodgeit.csv
+gyoithon_report_192.168.220.129_80_cyclone.csv
+gyoithon_report_192.168.220.129_80_vicnum.csv
+gyoithon_report_192.168.220.129_80_WackoPicko.csv
+gyoithon_censys_report_www.gyoithon.example.com_443_test.csv
 ```
-レポート名の形式は「`gyoithon_report_FQDN(or IP address)_Root Path.csv`」。  
-レポートの各カラムは以下のとおり。  
+
+GyoiThonは下記2種類のレポートを生成する。  
+
+ * `gyoithon_report_target FQDN(or IP address)_Port number_Root Path.csv`.  
+ 製品名、バージョン、CVE番号等を含むメインのレポート。  
+ レポート名の形式は「`gyoithon_report_FQDN(or IP address)_Port number_Root Path.csv`」。  
+ レポートの各カラムは以下のとおり。  
 
 |カラム|解説|記載例|
 |:----|:----|:----|
 |fqdn|対象サーバのFQDN|`www.gyoithon.example.com`|
 |ip_addr|対象サーバのIPアドレス|`192.168.220.129`|
-|port|対象サーバのポート番号|80|
+|port|対象サーバのポート番号|`80`|
 |cloud_type|利用しているクラウドサービス（Azure or AWS or GCP）|`AWS`|
 |method|GyoiThonの調査手法名|`Crawling`|
 |url|アクセスしたURL|`http://192.168.220.129:80/WackoPicko/admin/index.php?page=login`|
@@ -229,3 +235,26 @@ gyoithon_report_192.168.220.129_WackoPicko.csv
 |server_header|HTTPレスポンスのServerヘッダ値|`Server: Apache/2.2.14 (Ubuntu) mod_mono/2.4.3 PHP/5.3.2`|
 |log|生ログのPath|`/usr/home/~snip~/http_192.168.220.129_80_20181112170525765.log`|
 |date|調査日時|`2018/11/12  17:05:25`|
+
+ * `gyoithon_censys_report_target FQDN(or IP address)_Port number_Root Path.csv`.  
+ Censysを使用して取得したサーバ情報、証明書情報を含むレポート。  
+ レポート名の形式は「`gyoithon_censys_report_FQDN(or IP address)_Port number_Root Path.csv`」。  
+ レポートの各カラムは以下のとおり。  
+
+|Column|Description|Example|
+|:----|:----|:----|
+|fqdn|対象サーバのFQDN。|`www.gyoithon.example.com`|
+|ip_addr|対象サーバのIPアドレス。|`192.168.220.129`|
+|category|取得情報のカテゴリ。|`Server Info` or `Certification Info`|
+|open_port|オープンWebポート番号。|`443`|
+|protocol|オープンWebポートのプロトコル。|`https`|
+|sig_algorithm|証明書の署名アルゴリズム。|`SHA256-RSA`|
+|cname|証明書のコモンネーム。|`www.gyoithon.example.com`|
+|valid_start|証明書の有効期限（開始日）。|`2018-08-15T00:00:00Z`|
+|valid_end|証明書の有効期限（終了日）。|`2019-09-16T12:00:00Z`|
+|organization|証明書の組織名称。|`['GyoiThon coorporation, Inc.`|
+|date|調査日時。|`2018/11/22  11:19:36`|
+
+| Note |
+|:-----|
+| Censysが保持する情報は最新ではない可能性がある（インターネット全体の巡回に数日から数週間程度掛かるため）。 |
