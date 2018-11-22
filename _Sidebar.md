@@ -15,6 +15,8 @@
 * [DEFCON26 DemoLabs](https://www.defcon.org/html/defcon-26/dc-26-demolabs.html#GyoiThon)
   * [slide](https://github.com/gyoisamurai/GyoiThon/blob/master/handout/DEFCON26_slide.pdf)
   * [handout](https://github.com/gyoisamurai/GyoiThon/blob/master/handout/BHUSA2018_handout.pdf)
+* [OWS in CSS2018](https://www.iwsec.org/ows/2018/)
+  * [slide](https://www.slideshare.net/babaroa/oss-120683489)
 * [AV TOKYO 2018 HIVE](http://ja.avtokyo.org/avtokyo2018/event)
 
 # Change log
