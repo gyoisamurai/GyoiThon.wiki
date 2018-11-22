@@ -78,7 +78,7 @@ root@kali:~/GyoiThon# python3 gyoithon.py
 
 |カテゴリ|項目|解説|
 |:----|:----|:----|
-|Common|max_target_url|調査対象の最大URL数。Web Crawlingで取得したURL数が当該値を超える場合は切り捨てられる。デフォルトは`100`。制限しない場合は`0`を設定する。|
+|Common|max_target_url|調査対象の最大URL数。Web Crawlingで取得したURL数が当該値を超える場合は切り捨てられる。デフォルトは`100`。`0`を設定した場合は無制限。|
 ||max_target_byte|ページの最大調査レスポンスbyte。当該値を超えるレスポンスbyte分は調査対象外となる。デフォルトは`10000`byte。`0`を設定した場合は無制限。|
 ||scramble|Web Crawlingで取得したURLリストをランダムに並べ替える。デフォルト`1`（有効）。`0`を設定した場合は並べ替えしない。|
 
