@@ -214,46 +214,46 @@ GyoiThonは下記2種類のレポートを生成する。
  レポート名の形式は「`gyoithon_report_FQDN(or IP address)_Port number_Root Path.csv`」。  
  レポートの各カラムは以下のとおり。  
 
-|カラム|解説|記載例|
-|:----|:----|:----|
-|fqdn|対象サーバのFQDN|`www.gyoithon.example.com`|
-|ip_addr|対象サーバのIPアドレス|`192.168.220.129`|
-|port|対象サーバのポート番号|`80`|
-|cloud_type|利用しているクラウドサービス（Azure or AWS or GCP）|`AWS`|
-|method|GyoiThonの調査手法名|`Crawling`|
-|url|アクセスしたURL|`http://192.168.220.129:80/WackoPicko/admin/index.php?page=login`|
-|vendor_name|特定した製品のベンダー名|`apache`|
-|prod_name|製品名|`http_server`|
-|prod_version|製品のバージョン|`2.2.14`|
-|prod_trigger|製品特定時のトリガ（証跡）|`Apache/2.2.14`|
-|prod_type|製品カテゴリ（Web or CMS or Framework etc..）|`Web`|
-|prod_vuln|該当するCVE番号（CVSSスコアの降順に列挙）|`CVE-2017-3167, CVE-2017-3169, CVE-2017-7668` ...|
-|origin_login|Webアプリ独自のログイン画面有無（機械学習による推定とURL文字列判定の2パターン）|`Log : 37.5 %\nUrl : 100.0 %`|
-|origin_login_trigger|ログイン画面判定時のトリガ（証跡）|`Log : name",<input type="password"\nUrl : login`|
-|wrong_comment|特定した不要なコメント|`パスワードは「password1234」です。`|
-|error_msg|特定した不要なメッセージ|`Warning: mysql_connect() ..snip.. in auth.php on line 38`|
-|server_header|HTTPレスポンスのServerヘッダ値|`Server: Apache/2.2.14 (Ubuntu) mod_mono/2.4.3 PHP/5.3.2`|
-|log|生ログのPath|`/usr/home/~snip~/http_192.168.220.129_80_20181112170525765.log`|
-|date|調査日時|`2018/11/12  17:05:25`|
+ |カラム|解説|記載例|
+ |:----|:----|:----|
+ |fqdn|対象サーバのFQDN|`www.gyoithon.example.com`|
+ |ip_addr|対象サーバのIPアドレス|`192.168.220.129`|
+ |port|対象サーバのポート番号|`80`|
+ |cloud_type|利用しているクラウドサービス（Azure or AWS or GCP）|`AWS`|
+ |method|GyoiThonの調査手法名|`Crawling`|
+ |url|アクセスしたURL|`http://192.168.220.129:80/WackoPicko/admin/index.php?page=login`|
+ |vendor_name|特定した製品のベンダー名|`apache`|
+ |prod_name|製品名|`http_server`|
+ |prod_version|製品のバージョン|`2.2.14`|
+ |prod_trigger|製品特定時のトリガ（証跡）|`Apache/2.2.14`|
+ |prod_type|製品カテゴリ（Web or CMS or Framework etc..）|`Web`|
+ |prod_vuln|該当するCVE番号（CVSSスコアの降順に列挙）|`CVE-2017-3167, CVE-2017-3169, CVE-2017-7668` ...|
+ |origin_login|Webアプリ独自のログイン画面有無（機械学習による推定とURL文字列判定の2パターン）|`Log : 37.5 %\nUrl : 100.0 %`|
+ |origin_login_trigger|ログイン画面判定時のトリガ（証跡）|`Log : name",<input type="password"\nUrl : login`|
+ |wrong_comment|特定した不要なコメント|`パスワードは「password1234」です。`|
+ |error_msg|特定した不要なメッセージ|`Warning: mysql_connect() ..snip.. in auth.php on line 38`|
+ |server_header|HTTPレスポンスのServerヘッダ値|`Server: Apache/2.2.14 (Ubuntu) mod_mono/2.4.3 PHP/5.3.2`|
+ |log|生ログのPath|`/usr/home/~snip~/http_192.168.220.129_80_20181112170525765.log`|
+ |date|調査日時|`2018/11/12  17:05:25`|
 
  * `gyoithon_censys_report_target FQDN(or IP address)_Port number_Root Path.csv`.  
  Censysを使用して取得したサーバ情報、証明書情報を含むレポート。  
  レポート名の形式は「`gyoithon_censys_report_FQDN(or IP address)_Port number_Root Path.csv`」。  
  レポートの各カラムは以下のとおり。  
 
-|Column|Description|Example|
-|:----|:----|:----|
-|fqdn|対象サーバのFQDN。|`www.gyoithon.example.com`|
-|ip_addr|対象サーバのIPアドレス。|`192.168.220.129`|
-|category|取得情報のカテゴリ。|`Server Info` or `Certification Info`|
-|open_port|オープンWebポート番号。|`443`|
-|protocol|オープンWebポートのプロトコル。|`https`|
-|sig_algorithm|証明書の署名アルゴリズム。|`SHA256-RSA`|
-|cname|証明書のコモンネーム。|`www.gyoithon.example.com`|
-|valid_start|証明書の有効期限（開始日）。|`2018-08-15T00:00:00Z`|
-|valid_end|証明書の有効期限（終了日）。|`2019-09-16T12:00:00Z`|
-|organization|証明書の組織名称。|`['GyoiThon coorporation, Inc.`|
-|date|調査日時。|`2018/11/22  11:19:36`|
+ |Column|Description|Example|
+ |:----|:----|:----|
+ |fqdn|対象サーバのFQDN。|`www.gyoithon.example.com`|
+ |ip_addr|対象サーバのIPアドレス。|`192.168.220.129`|
+ |category|取得情報のカテゴリ。|`Server Info` or `Certification Info`|
+ |open_port|オープンWebポート番号。|`443`|
+ |protocol|オープンWebポートのプロトコル。|`https`|
+ |sig_algorithm|証明書の署名アルゴリズム。|`SHA256-RSA`|
+ |cname|証明書のコモンネーム。|`www.gyoithon.example.com`|
+ |valid_start|証明書の有効期限（開始日）。|`2018-08-15T00:00:00Z`|
+ |valid_end|証明書の有効期限（終了日）。|`2019-09-16T12:00:00Z`|
+ |organization|証明書の組織名称。|`GyoiThon coorporation, Inc.`|
+ |date|調査日時。|`2018/11/22  11:19:36`|
 
 | Note |
 |:-----|
