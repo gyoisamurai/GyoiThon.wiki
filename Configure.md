@@ -15,6 +15,8 @@
 ||log_file|監査ログのファイル名。変更不要。|gyoithon.log|
 ||signature_path|シグネチャの格納Path。変更不要。|signatures|
 ||module_path|拡張モジュールの格納Path。変更不要。|modules|
+||proxy|プロキシサーバの情報（設定例:`http://192.168.184.1:8083`）。適宜変更。|NULL|
+||user-agent|GyoiThonが送信するHTTPリクエストのUser Agent。適宜変更。|Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:63.0) Gecko/20100101 Firefox/63.0|
 |CloudChecker||クラウドサービス利用有無調査用のパラメータ。||
 ||aws_srv_name|AWSのサービス名称。変更不要。|Amazon Web Service|
 ||aws_ip_range|AWSのIP Rangeが定義されたURL。変更不要。|https://ip-ranges.amazonaws.com/ip-ranges.json|
