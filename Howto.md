@@ -258,3 +258,17 @@ root@kali:~/GyoiThon/modules/data/ vim exploit_tree.json
 ```
 
 上記の例は、Exploitモジュール「`exploit/unix/webapp/joomla_media_upload_exec`」のオプション項目「`TARGETURI`」を、「`/joomla`」から「`/my_original_dir/`」に変更した様子を示している。  
+
+### 4. Proxy経由で対象サーバにアクセスする方法
+GyoiThonは対象サーバにProxyサーバ経由でアクセスすることが可能である。  
+Proxyを使用する場合は、`config.ini`の以下の項目を変更する。  
+
+|Category|Parameter|Description|
+|:----|:----|:----|
+|Common|proxy|Proxyサーバ情報を「`scheme://host:port`」形式で記述する (ex: `http://proxy-example:8083`)。 |
+||proxy_user|Proxy認証が必要な場合、認証用のユーザIDを記述する。|
+||proxy_pass|Proxy認証が必要な場合、認証用のパスワードを記述する。|
+
+| Note |
+|:-----|
+| 現在、GyoiThonはBasic認証にのみ対応している。|
