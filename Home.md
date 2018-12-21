@@ -15,6 +15,7 @@
 * 2018年10月24日:[OWS in CSS2018](https://www.iwsec.org/ows/2018/)
   * [slide](https://www.slideshare.net/babaroa/oss-120683489)
 * 2018年11月03日:[AV TOKYO 2018 HIVE](http://ja.avtokyo.org/avtokyo2018/event)
+* 2018年12月22日-23日:[SECCON 2018](https://2018.seccon.jp/seccon/yorozu2018.html)  
 
 ## ドキュメント
 * [Installation](https://github.com/gyoisamurai/GyoiThon/wiki/Installation/)
