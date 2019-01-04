@@ -56,20 +56,11 @@ GyoiThonは**リモート**から対象のWebサーバにアクセスし、サ�
 | ご興味を持った方は、**あなたの管理下にあるサーバ**に対し、**あなた自身の責任の下**でお使いください。 |
 
 ## 動作確認環境
- * Kali Linux 2018.2
-   * CPU: Intel(R) Core(TM) i5-5200U 2.20GHz
-   * Memory: 8.0GB
-   * Metasploit Framework 4.16.48-dev
-   * Python 3.6.1（Anaconda3）
- * 依存ライブラリ
-   * censys==0.0.8
-   * docopt==0.6.2
-   * google-api-python-client==1.7.4
-   * jinja2==2.10
-   * msgpack-python==0.5.6
-   * pandas==0.23.4
-   * urllib3==1.23
-   * Scrapy==1.5.1
+ * Kali Linux 2018.2  
+   * CPU: Intel(R) Core(TM) i5-5200U 2.20GHz  
+   * Memory: 8.0GB  
+   * Metasploit Framework 4.16.48-dev  
+   * Python 3.6.6  
 
 ## ライセンス
 [Apache License 2.0](https://github.com/gyoisamurai/GyoiThon/blob/master/LICENSE)
