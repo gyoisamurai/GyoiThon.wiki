@@ -19,6 +19,8 @@
 ||proxy_user|プロキシ認証に使用するユーザID。適宜変更。|NULL|
 ||proxy_pass|プロキシ認証に使用するパスワード。適宜変更。|NULL|
 ||user-agent|GyoiThonが送信するHTTPリクエストのUser Agent。適宜変更。|Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:63.0) Gecko/20100101 Firefox/63.0|
+||default_charset|受信したHTTPレスポンスをデコードする際のデフォルト文字コード。適宜変更。|UTF-8|
+||redirect|リダイレクトの制御。有効にした場合、リダイレクト先のHTTPレスポンスを分析対象とする。無効=0、有効=1。適宜変更。|0|
 |CloudChecker||クラウドサービス利用有無調査用のパラメータ。||
 ||aws_srv_name|AWSのサービス名称。変更不要。|Amazon Web Service|
 ||aws_ip_range|AWSのIP Rangeが定義されたURL。変更不要。|https://ip-ranges.amazonaws.com/ip-ranges.json|
@@ -85,6 +87,7 @@
 ||report_temp|Exploit結果の一次保管ファイル名。変更不要。|gyoithon_exploit_temp_*.csv|
 ||template|Exploitレポートのテンプレート。変更不要。|report_template.html|
 ||header|Exploitレポートのカラム名。変更不要。|fqdn@ip_addr@port@cloud_type@method@url@vendor_name@prod_name@prod_version@prod_trigger@prod_type@prod_vuln@origin_login@origin_login_trigger@wrong_comment@error_msg@server_header@log@date|
+||header_censys|Censysレポートのカラム名。変更不要。|fqdn@ip_addr@category@open_port@protocol@sig_algorithm@cname@valid_start@valid_end@organization@date|
 |Spider||||
 ||output_filename|Crawlingログのファイル名。変更不要。|_crawl_result.json|
 ||depth_limit|Crawlingの最大階層。**適宜変更**。|2|
