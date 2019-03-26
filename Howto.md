@@ -1,5 +1,5 @@
 # How to
-### 1. シグネチャ（文字列マッチングパターン）を追加する方法  
+### 1. シグネチャ（文字列マッチングパターン）を**手動で**追加する方法  
 シグネチャはPath「`signatures`」に格納されている。  
 
 ```
@@ -169,7 +169,7 @@ Login@.*(login|log_in|logon|log_on|signin|sign_in).*
 |:---|
 |上述した`ベンダ名`と`製品名`は、必ず[CPE形式](https://en.wikipedia.org/wiki/Common_Platform_Enumeration)に準拠すること（CPE形式のベンダ名・製品名でNVDからCVE番号を検索するため）。|
 
-### 2. 学習データを追加する方法  
+### 2. 学習データを**手動で**追加する方法  
 機械学習のための学習データはPath「`modules/train_data/`」に格納されている。  
 
 ```
