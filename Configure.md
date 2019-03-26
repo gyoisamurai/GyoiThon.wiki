@@ -109,3 +109,15 @@
 |Censys||||
 ||api_id|CensysのAPIキー。**適宜変更**。|your_api_id|
 ||secret|CensysのSecretキー。**適宜変更**。|your_secret_key|
+|Creator||||
+||compress_dir|インポート対象パッケージファイルの格納Path。**変更不要**。|`compressed_package`|
+||signature_dir|実行ログの格納Path。**変更不要**。|`temp_signatures`|
+||prohibit_ext|シグネチャ化したくないファイル拡張子。複数の拡張子を定義する場合は`@`区切りで記載する。**適宜変更**。|`txt@csv`|
+||result_file|実行ログのファイル名。**変更不要**。|`result_*.csv`|
+||header|実行ログのヘッダ情報。**変更不要**。|`index@product@file_path@ext_type@ext_count@files`|
+||score_table|拡張子毎のスコアを定義したスコアテーブル名。**変更不要**。|`score_table.csv`|
+||unknown_score|スコアテーブルに含まれていない拡張子のスコア。**適宜変更**。|`0.2`|
+||threshold|公開有無の基準となる閾値。**適宜変更**。|`0.7`|
+||turn_inside_num|公開判定する最大ノード数。**適宜変更**。|`2`|
+||try_othello_num|公開Pathに囲まれた非公開Pathを公開Pathに変更する処理（オセロ）の実行回数。**適宜変更**。|`2`|
+||del_open_root_dir|公開Pathの上位Pathをシグネチャから除外する際の階層。**適宜変更**。|`1`|
