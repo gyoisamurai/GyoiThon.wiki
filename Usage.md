@@ -3,7 +3,7 @@ GyoiThonはオプション未指定の[デフォルトモード](https://github.
 
 ```
 usage:
-    gyoithon.py [-s] [-m] [-g] [-e] [-c] [-p] [-l <log_path>]
+    gyoithon.py [-s] [-m] [-g] [-e] [-c] [-p] [-l --log_path=<path>] [-d --category=<category> --vendor=<vendor> --package=<package>]
     gyoithon.py -h | --help
 options:
     -s   Optional : Examine cloud service.
@@ -13,6 +13,7 @@ options:
     -c   Optional : Discover open ports and wrong ssl server certification using Censys.
     -p   Optional : Execute exploit module using Metasploit.
     -l   Optional : Analyze log based HTTP response for identify product/version.
+    -d   Optional : Development of signature and train data.
     -h --help     Show this help message and exit.
 ```
 ※GyoiThonのインストール手順は[Installation](https://github.com/gyoisamurai/GyoiThon/wiki/Installation)を参照のこと。  
@@ -177,7 +178,7 @@ root@kali:~/GyoiThon# python3 gyoithon.py -p
 
 ### 8.蓄積ログ分析モードで実行
 ```
-root@kali:~/GyoiThon# python3 gyoithon.py -l "Full path of stored logs"
+root@kali:~/GyoiThon# python3 gyoithon.py -l --log_path="Full path of stored logs"
 ```
 
 「`-l`」オプションを付けた場合、（Web Crawlingは行わずに）事前に取得/蓄積されたHTTPレスポンスログに対して各種調査を行う。  
@@ -207,8 +208,19 @@ root@kali:~/GyoiThon# python3 gyoithon.py -s -m -g
 
 #### 全オプションを付与
 ```
-root@kali:~/GyoiThon# python3 gyoithon.py -s -m -g -e -c -p -l "Full path of stored logs"
+root@kali:~/GyoiThon# python3 gyoithon.py -s -m -g -e -c -p -l --log_path="Full path of stored logs"
 ```
+
+### <a name="generating_sig">10.シグネチャ/学習データの自動作成モードで実行</a>
+```
+root@kali:~/GyoiThon# python3 gyoithon.py -d --category=CMS --vendor=joomla! --package=Joomla!@3.9.4@_origin.tar.zip
+```
+
+|オプション|解説|サンプル|
+|:----|:----|:----|
+|--category|シグネチャ/学習データに記載される製品カテゴリ。|`OS` or `WEB` or `FRAMEWORK` or `CMS`.|
+|--vendor|シグネチャ/学習データに記載される製品ベンダー名。|`wordpress`, `joomla!`, `drupal`.|
+|--package|インポートするパッケージフィル名。**製品/バージョン/その他拡張子等を`@`区切りで記載する必要がある。**|`WordPress@4.9.8@.tar.gz`, `Joomla!@3.9.4@_origin.tar.zip`, `Drupal@8.6.3@.tar.gz`.|
 
 ## レポートの確認
 GyoiThonの実行が完了すると、下記のPathに調査対象サーバ毎のレポートが生成される。  
