@@ -229,7 +229,42 @@ root@kali:~/GyoiThon# python3 gyoithon.py -d --category=CMS --vendor=joomla! --p
 |--vendor|シグネチャ/学習データに記載される製品ベンダー名。|`wordpress`, `joomla!`, `drupal`.|
 |--package|インポートするパッケージフィル名。**製品/バージョン/その他拡張子等を`@`区切りで記載する必要がある。**|`WordPress@4.9.8@.tar.gz`, `Joomla!@3.9.4@_origin.tar.zip`, `Drupal@8.6.3@.tar.gz`.|
 
-### --no-update-vulndb
+### <a name="generating_fqdn_list">11.関連ドメインリストの作成</a>
+```
+root@kali:~/GyoiThon# python3 gyoithon.py -i
+```
+
+「`-i`」オプションを付けた場合、対象組織（会社など）に関連するFQDNをを調査する（ターゲットサーバの脆弱性調査は行わない）。調査対象組織の情報は`inventory_list.txt`に記載する。  
+
+* inventory_list.txt
+```
+https://gyoithon.example.com/	株式会社御意村
+```
+
+| Note |
+|:-----|
+| URLと組織名は`タブ`で区切ること。URLは必ず`/`で終えるように記述する。また、組織名はJPRS WHOIS検索の「ドメイン名情報(登録者名)」の検索にヒットする文字列にすること。 |
+
+複数の組織を調査する場合は、以下のように`inventory_list.txt`に改行区切りで組織名を記述する。  
+
+```
+https://gyoithon1.example.com/	株式会社御意村1
+https://gyoithon2.example.com/	株式会社御意村2
+https://gyoithon3.example.com/	株式会社御意村3
+```
+
+また、`exclude_fqdn.txt`に任意のFQDNを記述することで、調査対象外にすることが可能である。  
+
+* exclude_fqdn.txt
+```
+www.facebook.com
+ja-jp.facebook.com
+twitter.com
+www.twitter.com
+www.youtube.com
+www.instagram.com
+instagram.com
+```
 
 ## レポートの確認
 GyoiThonの実行が完了すると、下記のPathに調査対象サーバ毎のレポートが生成される。  
