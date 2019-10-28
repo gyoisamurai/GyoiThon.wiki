@@ -3,8 +3,10 @@ GyoiThonはオプション未指定の[デフォルトモード](https://github.
 
 ```
 usage:
-    gyoithon.py [-s] [-m] [-g] [-e] [-c] [-p] [-l --log_path=<path>] [-d --category=<category> --vendor=<vendor> --package=<package>]
-    gyoithon.py -h | --help
+    {f} [-s] [-m] [-g] [-e] [-c] [-p] [-l --log_path=<path>] [--no-update-vulndb]
+    {f} [-d --category=<category> --vendor=<vendor> --package=<package>]
+    {f} [-i]
+    {f} -h | --help
 options:
     -s   Optional : Examine cloud service.
     -m   Optional : Analyze HTTP response for identify product/version using Machine Learning.
@@ -14,6 +16,7 @@ options:
     -p   Optional : Execute exploit module using Metasploit.
     -l   Optional : Analyze log based HTTP response for identify product/version.
     -d   Optional : Development of signature and train data.
+    -i   Optional : Explore relevant FQDN with the target FQDN. 
     -h --help     Show this help message and exit.
 ```
 ※GyoiThonのインストール手順は[Installation](https://github.com/gyoisamurai/GyoiThon/wiki/Installation)を参照のこと。  
