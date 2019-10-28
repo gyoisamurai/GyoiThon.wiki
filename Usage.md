@@ -70,7 +70,7 @@ root@kali:~/GyoiThon# python3 gyoithon.py
  |:----|:----|:----|
  |Spider|concurrent_reqs|Crawlingの同時実行数。デフォルトは`1`。`0`を指定した場合、Scrapyのデフォルト値「`16`」が適用される。|
  ||depth_limit|Crawlingで探索する最大階層。デフォルトは`2`階層。|
- ||delay_time|Crawlingの時間間隔。デフォルトは`3`秒。|
+ ||delay_time|Crawlingの時間間隔。デフォルトは`10`秒。|
  ||time_out|Spiderのタイムアウト時間。デフォルトは`300`秒。|
  ||item_count|最大URL抽出数。デフォルトは`50`個。 `0`を設定した場合は無制限。|
  ||page_count|1ページあたりの最大URL抽出数。デフォルトは`50`。`0`を設定した場合は無制限。|
@@ -89,6 +89,10 @@ root@kali:~/GyoiThon# python3 gyoithon.py
 | Note |
 |:-----|
 | 調査速度の短縮と調査精度はトレードオフの関係になる。|
+
+* 脆弱性DBを更新しない  
+GyoiThonは起動時にNVDとローカルの脆弱性DBの同期を取る。  
+`--no-update-vulndb`オプションを付けることで、同期処理をスキップする事が可能である。  
 
 ### 2.クラウドサービス調査モードで実行
 ```
@@ -224,6 +228,8 @@ root@kali:~/GyoiThon# python3 gyoithon.py -d --category=CMS --vendor=joomla! --p
 |--category|シグネチャ/学習データに記載される製品カテゴリ。|`OS` or `WEB` or `FRAMEWORK` or `CMS`.|
 |--vendor|シグネチャ/学習データに記載される製品ベンダー名。|`wordpress`, `joomla!`, `drupal`.|
 |--package|インポートするパッケージフィル名。**製品/バージョン/その他拡張子等を`@`区切りで記載する必要がある。**|`WordPress@4.9.8@.tar.gz`, `Joomla!@3.9.4@_origin.tar.zip`, `Drupal@8.6.3@.tar.gz`.|
+
+### --no-update-vulndb
 
 ## レポートの確認
 GyoiThonの実行が完了すると、下記のPathに調査対象サーバ毎のレポートが生成される。  
