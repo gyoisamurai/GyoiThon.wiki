@@ -74,7 +74,7 @@
 ||nvd_name|GyoiVulnDBのファイル名。変更不要。|vulns_nvd.csv|
 ||nvd_db_header|GyoiVulnDBのカラム名。変更不要。|last_modified_date@data_type@problem_type@id@cvss_v2_score@cvss_v3_score@category@vendor_name@product_name@version_value@update_value@edition_value@description|
 ||nvd_year_name|年次毎の脆弱性情報ファイル名。変更不要。|vulns_*_nvd.csv|
-||cve_years|脆弱性情報の取得年次。**適宜変更**。|2002@2003@2004@2005@2006@2007@2008@2009@2010@2011@2012@2013@2014@2015@2016@2017@2018|
+||cve_years|脆弱性情報の取得年次。**適宜変更**。|2002@2003@2004@2005@2006@2007@2008@2009@2010@2011@2012@2013@2014@2015@2016@2017@2018@2019|
 ||nvd_meta_url|NVDのmetaデータURL。変更不要。|https://nvd.nist.gov/feeds/json/cve/1.0/nvdcve-1.0-*.meta|
 ||nvd_zip_url|NVDの脆弱性情報URL。変更不要。|https://nvd.nist.gov/feeds/json/cve/1.0/nvdcve-1.0-*.json.zip|
 ||nvd_chk_date_regex|NVDの脆弱性情報更新日時を抽出する正規表現。変更不要。|^lastModifiedDate:(.*T.*)-.*[\r\n]|
@@ -91,10 +91,10 @@
 |Spider||||
 ||output_filename|Crawlingログのファイル名。変更不要。|_crawl_result.json|
 ||depth_limit|Crawlingの最大階層。**適宜変更**。|2|
-||delay_time|Crawlingの実行間隔。単位は秒。**適宜変更**。|3.0|
-||time_out|Spiderのタイムアウト時間。単位は秒。**適宜変更**。|600|
-||item_count|最大URL抽出数。**適宜変更**。|300|
-||page_count|1ページあたりの最大URL抽出数。**適宜変更**。|0|
+||delay_time|Crawlingの実行間隔。単位は秒。**適宜変更**。|10.0|
+||time_out|Spiderのタイムアウト時間。単位は秒。**適宜変更**。|300|
+||item_count|最大URL抽出数。**適宜変更**。|50|
+||page_count|1ページあたりの最大URL抽出数。**適宜変更**。|50|
 ||error_count|最大許容エラー数。**適宜変更**。|0|
 |Exploit||||
 ||server_host|RPCサーバに割り当てたIPアドレス。**適宜変更**。|192.168.220.150|
@@ -121,3 +121,22 @@
 ||turn_inside_num|公開判定する最大ノード数。**適宜変更**。|`2`|
 ||try_othello_num|公開Pathに囲まれた非公開Pathを公開Pathに変更する処理（オセロ）の実行回数。**適宜変更**。|`2`|
 ||del_open_root_dir|公開Pathの上位Pathをシグネチャから除外する際の階層。**適宜変更**。|`1`|
+|Inventory||||
+||black_list|ブラックリストのファイル名。**変更不要**。|`exclude_fqdn.txt`|
+||max_search_num|Google Search APIで検索するページ数。**適宜変更**。|`10`|
+||jprs_url|JPRS WHOIS検索サービスのURL。**変更不要**。|`https://whois.jprs.jp/`|
+||jprs_regex_multi|JPRS WHOIS検索結果を抽出する正規表現（複数のドメイン）。**変更不要**。|`{}.*\s*<a.*>(.*)</a>[\r\n]`|
+||jprs_regex_single|JPRS WHOIS検索結果を抽出する正規表現（1つのドメイン）。**変更不要**。|`\[ドメイン名\]\s+([\w\Wa-zA-Z\.].*)[\r\n]@\[Domain Name\]\s+([\w\Wa-zA-Z\.].*)[\r\n]`|
+||jpnic_url|JPNIC Gateway検索サービスのURL。**変更不要**。|`https://whois.nic.ad.jp/cgi-bin/whois_gw`|
+||jpnic_regex_multi|JPNIC Gateway検索結果を抽出する正規表現（複数のIP）。**変更不要**。|`{}.*\s.*<a.*>(.*)</a>[\r\n]`|
+||jpnic_regex_single|JPNIC Gateway検索結果を抽出する正規表現（1つのIP）。**変更不要**。|`{}.*\s.*<a.*>(.*)</a>[\r\n]`|
+||nslookup_delay_time|nslookupコマンドの実行間隔。**適宜変更**。|`1.0`|
+||nslookup_cmd|nslookupコマンド。**変更不要**。|`nslookup -q=`|
+||nslookup_options|nslookupコマンドのオプション。**変更不要**。|`CNAME@MX@NS@SOA@TXT`|
+||cname_regex|nslookup結果からCNAMEを抽出する正規表現（1つのCNAME）。**変更不要**。|`canonical\sname\s=\s(.*)[\r\n]@canonical\sname\s=\s(.*)[\r\n]`|
+||cname_regex_multi|nslookup結果からCNAMEを抽出する正規表現（複数のCNAME）。**変更不要**。|`canonical\sname\s=\s(.*)[\r\n]@canonical\sname\s=\s(.*)[\r\n]`|
+||mx_rec_regex|nslookup結果からMXレコードを抽出する正規表現（1つのMXレコード）。**変更不要**。|`mail\saddr\s=\s(.*)[\r\n]@mail\saddr\s=\s(.*)[\r\n]`|
+||mx_rec_regex_multi|nslookup結果からMXレコードを抽出する正規表現（複数のMXレコード）。**変更不要**。|`(.*).*internet\saddress\s=\s.*$@(.*).*internet\saddress\s=\s.*$`|
+||ns_rec_regex|nslookup結果からNSレコードを抽出する正規表現。**変更不要**。|`name\sserver\s=\s(.*)[\r\n]@origin\s=\s(.*)[\r\n]`|
+||soa_rec_regex|nslookup結果からSOAレコードを抽出する正規表現。**変更不要**。|`name\sserver\s=\s(.*)[\r\n]@origin\s=\s(.*)[\r\n]`|
+||txt_rec_regex|nslookup結果からTXTレコードを抽出する正規表現。**変更不要**。|`v=spf\d{1,3}\sinclude\:(.*) .*[\r\n]@v=spf\d{1,3}\sinclude\:(.*) .*[\r\n]`|
